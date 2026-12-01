@@ -1,112 +1,95 @@
 # Some Launcher
 
-**A Minecraft launcher for Windows with the Some Visuals client.** It installs the
-game, keeps separate instances, connects visuals, mods, resource packs and shaders,
-and stores your somevisuals.ru account, subscription and Simki.
+[Русский](README.md) · **English**
 
-[Русская версия](README.md)
+A Minecraft launcher for Windows with the **Some Visuals** client. It installs
+the game and Fabric, creates separate builds, adds visuals, mods, resource packs
+and shaders, and keeps your somevisuals.ru account, subscription and Simki in
+one place.
 
-**[Download the latest version](https://github.com/someproduct/somelauncher-releases/releases/latest)** ·
+**[Download the latest version](https://github.com/someproduct/somelauncher/releases/latest)** ·
 [Website](https://somevisuals.ru) ·
-[All releases](https://github.com/someproduct/somelauncher-releases/releases)
+[All releases](https://github.com/someproduct/somelauncher/releases)
 
-> Windows 10/11, 64-bit. `.exe` installer (recommended) or `.msi`.
+## What it does
 
-## What it is
+- **Starts the game in one click.** Minecraft and Fabric are installed for you;
+  there is no manual client setup.
+- **Separate builds.** Every build has its own worlds, mods, resource packs,
+  shaders and settings. Experiments in one build never break another.
+- **Some Visuals client.** Rich visuals and optimisation without manual tuning.
+  The client updates itself.
+- **Modrinth catalog.** Search and install mods, resource packs and shaders with
+  SHA-512 verification. Anything you do not need can be switched off without
+  deleting the file.
+- **somevisuals.ru account.** Subscription, Simki balance, cosmetics and rewards
+  in one place, with no second sign-in.
+- **Fast repeat launches.** The launcher does not rebuild its library list or
+  wait for an update check every time you press Play.
+- **Clear settings.** Memory, Java, server auto-connect, interface language
+  (Russian, English, Ukrainian) and an optimisation mode.
+- **Updates without surprises.** A new launcher version shows what changed. A
+  game that is already running is never closed: the installer waits for you to
+  leave.
 
-Every instance runs its own Minecraft with its own version, mods, settings, worlds
-and folder. The launcher downloads the game and Java for you, keeps everything up
-to date and connects the Some Visuals client — no manual mod installs.
+## Installation
 
-## Features
+1. Open the [latest release](https://github.com/someproduct/somelauncher/releases/latest).
+2. Download `SomeLauncher_<version>_x64-setup.exe`.
+3. Run the installer and follow the prompts.
 
-### Instances
+Builds, worlds, settings and your account are kept when updating over an older
+version. The MSI is only for corporate deployment tools; regular players need
+the `setup.exe`.
 
-- As many instances as you like: create, rename and delete them right in the launcher.
-- Pick a Minecraft version and loader: **Fabric** for any instance, **Quilt** for
-  clean ones.
-- A **clean instance** comes with optimisation mods (Sodium, Lithium, FerriteCore
-  and others). They live outside `mods`, so you cannot delete them by accident, and
-  the game starts faster.
+## Windows warns during installation
 
-### Some Visuals
+SmartScreen may show “Windows protected your PC” or “Unrecognized app”. This is
+a **reputation warning about the installer**, not a virus report: the file is
+not signed with a paid code-signing certificate yet, and new builds have not
+built up reputation with Microsoft.
 
-- The client downloads and updates itself, then connects to the game on launch.
-- It is stored separately from the instance, so it cannot be removed or replaced by
-  a mod from the catalog.
-- If the client is not downloaded yet, the launcher warns you in the instance card
-  instead of silently starting plain Minecraft.
+What to click:
 
-### Catalog
+1. In the warning window, click **More info**.
+2. Click **Run anyway**.
+3. If the file was blocked after downloading: right-click it → **Properties** →
+   **Unblock** at the bottom → **OK**.
 
-- Modrinth search: mods, resource packs and shaders.
-- Filters by Minecraft version and the selected instance's loader.
-- One-click install with file verification and resume on connection loss.
-- Every mod gets its own icon and a translated description.
+Do not disable SmartScreen or Microsoft Defender entirely — that lowers your
+system security. Download the installer only from
+`github.com/someproduct/somelauncher/releases`; other sites are not an official
+source.
 
-### Resource packs and shaders
+On the development side the warning is removed by code signing: a Windows
+code-signing certificate (EV or OV) plus Microsoft reputation. Until a
+certificate is in place, the warning is expected Windows behaviour for a new
+installer.
 
-A pack is downloaded once into a shared cache and connected to any instance without
-downloading it again. The instance card shows what is already cached.
+## System requirements
 
-### Accounts and subscription
-
-- **No login** — a local nickname for singleplayer and offline servers.
-- **Microsoft** — sign in with a code at `microsoft.com/link`; your password never
-  reaches the launcher.
-- **somevisuals.ru account** — for the subscription and Simki: balance and expiry
-  are shown in the launcher, top-ups happen on the website.
-- Seasonal battle pass "Cubic Path": quests and rewards in Simki and subscription days.
-
-### Settings
-
-- Memory for the game, built-in or custom Java.
-- Russian, Ukrainian and English, four accent colours.
-- Minimise on game launch, keep logs, quick access to folders.
-
-## Getting started
-
-1. Download `SomeLauncher_<version>_x64-setup.exe` from the
-   [latest release](https://github.com/someproduct/somelauncher-releases/releases/latest).
-2. Run the installer. If Windows shows SmartScreen, click **"More info" → "Run
-   anyway"**: the build is not code-signed yet.
-3. Open the launcher and enter a nickname or sign in with Microsoft.
-4. Create an instance: name, Minecraft version, client and loader.
-5. Click **Install**, wait for the download and start the game.
-
-Mods, resource packs and shaders are installed from the **Catalog** tab.
-
-## Requirements
-
-- Windows 10 or 11, 64-bit.
-- 4 GB of RAM minimum, 8 GB is comfortable for instances with visuals.
-- About 2 GB of disk space for the game; instances with packs take more.
-- Internet for installation, updates and the catalog.
+- Windows 10 or Windows 11, 64-bit.
+- 4 GB of RAM for Minecraft (8 GB or more recommended).
+- Free disk space: about 1 GB for the game and libraries, plus room for builds,
+  worlds and resource packs.
+- Internet access for the first install and for downloading mods.
 
 ## Updates
 
-- A new version appears as a card in the corner of the window — the game stays open.
-- Installation starts when you click the button. If you are in game, the installer
-  runs right after you quit, and your world is left untouched.
-- Some Visuals updates in the background: immediately or after you quit the game.
+- The launcher checks for new versions itself and shows what changed.
+- The Some Visuals client updates in the background; the fresh file is swapped
+  in after you leave the game.
+- Old releases are removed: the repository always keeps only the three latest
+  versions, so the releases page stays clean and players are not confused.
 
-## Troubleshooting
+## Where things live
 
-| Problem | What to do |
-| --- | --- |
-| The game started without visuals | The Some Visuals client is not downloaded yet: check the warning in the instance card and your connection. |
-| Windows says "Unknown publisher" | The installer is not code-signed: "More info" → "Run anyway". |
-| The game does not start | Check memory and Java mode in settings, then open `logs/latest.log` in the instance folder. |
-| Worlds are gone | Worlds live in `%APPDATA%\SomeVisuals\instances\<instance>\saves`. Deleting an instance deletes its world too. |
+- `someproduct/somelauncher` — this repository: installers and the update feed.
+- Launcher sources live in a private repository.
+- The Some Visuals client and its updates live in a separate private feed.
 
-## Not available yet
-
-- Forge, NeoForge and OptiFine loaders.
-- Cosmetics.
-- macOS and Linux builds.
-
-Some Launcher is not affiliated with Mojang or Microsoft. Minecraft is a trademark
-of Mojang Studios.
+Some Launcher is not affiliated with Mojang or Microsoft. Minecraft is a
+trademark of Mojang Studios.
 
 ---
 
