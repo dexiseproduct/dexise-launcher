@@ -1,14 +1,14 @@
-# Some Launcher
+# Deluxe Launcher
 
 [Русский](README.md) · **English**
 
-A Minecraft launcher for Windows with the **Some Visuals** client. It installs
+A Minecraft launcher for Windows with the **Deluxe Visuals** client. It installs
 the game and Fabric, creates separate builds, adds visuals, mods, resource packs
-and shaders, and keeps your somevisuals.ru account, subscription and Simki in
+and shaders, and keeps your deluxevisuals.ru account, subscription and Simki in
 one place.
 
 **[Download the latest version](https://github.com/someproduct/somelauncher/releases/latest)** ·
-[Website](https://somevisuals.ru) ·
+[Website](https://deluxevisuals.ru) ·
 [All releases](https://github.com/someproduct/somelauncher/releases)
 
 ## What it does
@@ -17,15 +17,17 @@ one place.
   there is no manual client setup.
 - **Separate builds.** Every build has its own worlds, mods, resource packs,
   shaders and settings. Experiments in one build never break another.
-- **Some Visuals client.** Rich visuals and optimisation without manual tuning.
+- **Deluxe Visuals client.** Rich visuals and optimisation without manual tuning.
   The client updates itself.
 - **Modrinth catalog.** Search and install mods, resource packs and shaders with
   SHA-512 verification. Anything you do not need can be switched off without
   deleting the file.
-- **somevisuals.ru account.** Subscription, Simki balance, cosmetics and rewards
+- **deluxevisuals.ru account.** Subscription, Simki balance, cosmetics and rewards
   in one place, with no second sign-in.
 - **Fast repeat launches.** The launcher does not rebuild its library list or
   wait for an update check every time you press Play.
+- **Servers ready to go.** The launcher adds partner servers to every build's
+  multiplayer list by itself: they stay on top and never disappear.
 - **Clear settings.** Memory, Java, server auto-connect, interface language
   (Russian, English, Ukrainian) and an optimisation mode.
 - **Updates without surprises.** A new launcher version shows what changed. A
@@ -35,7 +37,7 @@ one place.
 ## Installation
 
 1. Open the [latest release](https://github.com/someproduct/somelauncher/releases/latest).
-2. Download `SomeLauncher_<version>_x64-setup.exe`.
+2. Download `DeluxeLauncher_<version>_x64-setup.exe`.
 3. Run the installer and follow the prompts.
 
 Builds, worlds, settings and your account are kept when updating over an older
@@ -77,7 +79,7 @@ installer.
 ## Updates
 
 - The launcher checks for new versions itself and shows what changed.
-- The Some Visuals client updates in the background; the fresh file is swapped
+- The Deluxe Visuals client updates in the background; the fresh file is swapped
   in after you leave the game.
 - Old releases are removed: the repository always keeps only the three latest
   versions, so the releases page stays clean and players are not confused.
@@ -86,11 +88,11 @@ installer.
 
 - `someproduct/somelauncher` — this repository: installers and the update feed.
 - Launcher sources live in a private repository.
-- The Some Visuals client and its updates live in a separate private feed.
+- The Deluxe Visuals client and its updates live in a separate private feed.
 
-Some Launcher is not affiliated with Mojang or Microsoft. Minecraft is a
+Deluxe Launcher is not affiliated with Mojang or Microsoft. Minecraft is a
 trademark of Mojang Studios.
 
 ---
 
-© 2026 Some Product · [somevisuals.ru](https://somevisuals.ru)
+© 2026 Deluxe Team · [deluxevisuals.ru](https://deluxevisuals.ru)
