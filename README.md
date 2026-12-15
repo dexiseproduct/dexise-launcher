@@ -1,14 +1,14 @@
-# Deluxe Launcher
+# Dexise Launcher
 
 **Русский** · [English](README.en.md)
 
-Лаунчер Minecraft для Windows с клиентом **Deluxe Visuals**. Он сам устанавливает
+Лаунчер Minecraft для Windows с клиентом **Dexise Visuals**. Он сам устанавливает
 игру и Fabric, создаёт отдельные сборки, подключает визуалы, моды, ресурспаки и
-шейдеры, а также хранит аккаунт deluxevisuals.ru, подписку и Симки.
+шейдеры, а также хранит аккаунт dexisevisuals.ru, подписку и Симки.
 
-**[Скачать последнюю версию](https://github.com/someproduct/somelauncher/releases/latest)** ·
-[Сайт](https://deluxevisuals.ru) ·
-[Все релизы](https://github.com/someproduct/somelauncher/releases)
+**[Скачать последнюю версию](https://github.com/someproduct/dexise-launcher/releases/latest)** ·
+[Сайт](https://dexisevisuals.ru) ·
+[Все релизы](https://github.com/someproduct/dexise-launcher/releases)
 
 ## Что умеет
 
@@ -16,11 +16,11 @@
   вручную собирать клиент не нужно.
 - **Отдельные сборки.** У каждой свои миры, моды, ресурспаки, шейдеры и
   настройки. Эксперименты в одной не ломают другую.
-- **Клиент Deluxe Visuals.** Сочная картинка и оптимизация без ручной настройки.
+- **Клиент Dexise Visuals.** Сочная картинка и оптимизация без ручной настройки.
   Клиент обновляется автоматически.
 - **Каталог Modrinth.** Поиск и установка модов, ресурспаков и шейдеров с
   проверкой SHA-512. Ненужное можно выключить, не удаляя файл.
-- **Аккаунт deluxevisuals.ru.** Подписка, баланс Симок, косметика и награды — в
+- **Аккаунт dexisevisuals.ru.** Подписка, баланс Симок, косметика и награды — в
   одном месте, без повторного входа.
 - **Быстрый повторный запуск.** Лаунчер не пересчитывает библиотеки и не ждёт
   проверку обновлений каждый раз, когда вы нажимаете «Играть».
@@ -33,8 +33,8 @@
 
 ## Установка
 
-1. Откройте [последний релиз](https://github.com/someproduct/somelauncher/releases/latest).
-2. Скачайте `DeluxeLauncher_<версия>_x64-setup.exe`.
+1. Откройте [последний релиз](https://github.com/someproduct/dexise-launcher/releases/latest).
+2. Скачайте `DexiseLauncher_<версия>_x64-setup.exe`.
 3. Запустите установщик и следуйте подсказкам.
 
 Сборки, миры, настройки и аккаунт сохраняются при обновлении поверх старой
@@ -57,7 +57,7 @@ SmartScreen может показать «Windows защитила ваш ком
 
 Не отключайте SmartScreen и Microsoft Defender целиком — это снижает защиту
 системы. Скачивайте установщик только со страницы
-`github.com/someproduct/somelauncher/releases`: другие сайты не являются
+`github.com/someproduct/dexise-launcher/releases`: другие сайты не являются
 официальным источником.
 
 Со стороны разработки предупреждение убирается подписью кода: сертификат
@@ -75,20 +75,20 @@ SmartScreen может показать «Windows защитила ваш ком
 ## Обновления
 
 - Лаунчер проверяет новые версии сам и показывает, что изменилось.
-- Клиент Deluxe Visuals обновляется в фоне; свежий файл подменяется после выхода
+- Клиент Dexise Visuals обновляется в фоне; свежий файл подменяется после выхода
   из игры.
 - Старые релизы удаляются: в репозитории всегда лежат только три последние
   версии, чтобы не засорять страницу и не путать игроков.
 
 ## Где что лежит
 
-- `someproduct/somelauncher` — этот репозиторий: установщики и лента обновлений.
+- `someproduct/dexise-launcher` — этот репозиторий: установщики и лента обновлений.
 - Исходники лаунчера — в приватном репозитории.
-- Клиент Deluxe Visuals и его обновления — в отдельном приватном фиде.
+- Клиент Dexise Visuals и его обновления — в отдельном приватном фиде.
 
-Deluxe Launcher не связан с Mojang или Microsoft. Minecraft — торговая марка
+Dexise Launcher не связан с Mojang или Microsoft. Minecraft — торговая марка
 Mojang Studios.
 
 ---
 
-© 2026 Deluxe Team · [deluxevisuals.ru](https://deluxevisuals.ru)
+© 2026 Dexise Product · [dexisevisuals.ru](https://dexisevisuals.ru)
