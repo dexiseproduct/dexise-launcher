@@ -7,9 +7,9 @@ the game and Fabric, creates separate builds, adds visuals, mods, resource packs
 and shaders, and keeps your dexisevisuals.ru account, subscription and Simki in
 one place.
 
-**[Download the latest version](https://github.com/someproduct/dexise-launcher/releases/latest)** ·
+**[Download the latest version](https://github.com/dexiseproduct/dexise-launcher/releases/latest)** ·
 [Website](https://dexisevisuals.ru) ·
-[All releases](https://github.com/someproduct/dexise-launcher/releases)
+[All releases](https://github.com/dexiseproduct/dexise-launcher/releases)
 
 ## What it does
 
@@ -36,7 +36,7 @@ one place.
 
 ## Installation
 
-1. Open the [latest release](https://github.com/someproduct/dexise-launcher/releases/latest).
+1. Open the [latest release](https://github.com/dexiseproduct/dexise-launcher/releases/latest).
 2. Download `DexiseLauncher_<version>_x64-setup.exe`.
 3. Run the installer and follow the prompts.
 
@@ -60,7 +60,7 @@ What to click:
 
 Do not disable SmartScreen or Microsoft Defender entirely — that lowers your
 system security. Download the installer only from
-`github.com/someproduct/dexise-launcher/releases`; other sites are not an official
+`github.com/dexiseproduct/dexise-launcher/releases`; other sites are not an official
 source.
 
 On the development side the warning is removed by code signing: a Windows
@@ -86,7 +86,7 @@ installer.
 
 ## Where things live
 
-- `someproduct/dexise-launcher` — this repository: installers and the update feed.
+- `dexiseproduct/dexise-launcher` — this repository: installers and the update feed.
 - Launcher sources live in a private repository.
 - The Dexise Visuals client and its updates live in a separate private feed.
 
