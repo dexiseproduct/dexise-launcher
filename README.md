@@ -6,9 +6,9 @@
 игру и Fabric, создаёт отдельные сборки, подключает визуалы, моды, ресурспаки и
 шейдеры, а также хранит аккаунт dexisevisuals.ru, подписку и Симки.
 
-**[Скачать последнюю версию](https://github.com/someproduct/dexise-launcher/releases/latest)** ·
+**[Скачать последнюю версию](https://github.com/dexiseproduct/dexise-launcher/releases/latest)** ·
 [Сайт](https://dexisevisuals.ru) ·
-[Все релизы](https://github.com/someproduct/dexise-launcher/releases)
+[Все релизы](https://github.com/dexiseproduct/dexise-launcher/releases)
 
 ## Что умеет
 
@@ -33,7 +33,7 @@
 
 ## Установка
 
-1. Откройте [последний релиз](https://github.com/someproduct/dexise-launcher/releases/latest).
+1. Откройте [последний релиз](https://github.com/dexiseproduct/dexise-launcher/releases/latest).
 2. Скачайте `DexiseLauncher_<версия>_x64-setup.exe`.
 3. Запустите установщик и следуйте подсказкам.
 
@@ -57,7 +57,7 @@ SmartScreen может показать «Windows защитила ваш ком
 
 Не отключайте SmartScreen и Microsoft Defender целиком — это снижает защиту
 системы. Скачивайте установщик только со страницы
-`github.com/someproduct/dexise-launcher/releases`: другие сайты не являются
+`github.com/dexiseproduct/dexise-launcher/releases`: другие сайты не являются
 официальным источником.
 
 Со стороны разработки предупреждение убирается подписью кода: сертификат
@@ -82,7 +82,7 @@ SmartScreen может показать «Windows защитила ваш ком
 
 ## Где что лежит
 
-- `someproduct/dexise-launcher` — этот репозиторий: установщики и лента обновлений.
+- `dexiseproduct/dexise-launcher` — этот репозиторий: установщики и лента обновлений.
 - Исходники лаунчера — в приватном репозитории.
 - Клиент Dexise Visuals и его обновления — в отдельном приватном фиде.
 
