@@ -17,7 +17,7 @@ one place.
   there is no manual client setup.
 - **Separate builds.** Every build has its own worlds, mods, resource packs,
   shaders and settings. Experiments in one build never break another.
-- **Dexise Visuals client.** Rich visuals and optimisation without manual tuning.
+- **Dexise Visuals client.** Rich visuals without manual tuning.
   The client updates itself.
 - **Modrinth catalog.** Search and install mods, resource packs and shaders with
   SHA-512 verification. Anything you do not need can be switched off without
